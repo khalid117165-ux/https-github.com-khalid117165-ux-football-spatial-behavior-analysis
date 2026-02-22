@@ -1,12 +1,20 @@
 # Football Player Spatial Behavior Analysis
 
-This project analyzes player movement behavior directly from broadcast football video using computer vision and data analytics.
+End-to-end analysis of football player spatial behavior directly from broadcast video using computer vision and data analytics.  
+The project demonstrates how tracking data can be extracted from TV footage and transformed into actionable performance insights.
 
-## Key components
-- Player detection and tracking using YOLO + ByteTrack
-- Trajectory extraction from broadcast video
-- Movement entropy metrics for spatial behavior analysis
+## Project highlights
+- Broadcast-based player detection and multi-object tracking
+- Trajectory extraction without access to optical tracking systems
+- Spatial entropy metrics to quantify movement variability
 - Role-agnostic player profiling for scouting and performance analysis
+- Fully reproducible pipeline using Python and Google Colab
+
+## Technical stack
+- Computer Vision: YOLO, ByteTrack
+- Data Analysis: Python, NumPy, Pandas
+- Visualization: Matplotlib
+- Environment: Google Colab
 
 ## Visual outputs
 ![Total distance](images/total_distance.png)
@@ -15,8 +23,13 @@ This project analyzes player movement behavior directly from broadcast football 
 ![Radar entropy](images/entropy_radar.png)
 
 ## Interactive notebook
-Google Colab:
-PASTE_COLAB_LINK_HERE
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1JRhkRyWkJRhRDBHO18HMT_ZFs49tuCmB)
+
+The notebook includes:
+- Player detection and tracking pipeline
+- Trajectory extraction logic
+- Spatial entropy computation
+- Visualization and comparative analysis
 
 ## LinkedIn post
 https://www.linkedin.com/feed/update/urn:li:ugcPost:7431138198895869952/
